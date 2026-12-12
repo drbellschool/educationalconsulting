@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:53:01.769Z",
+  "generatedAt": "2026-12-12T05:52:57.127Z",
   "criteria": {
     "tripName": "Bell Family Disney World Watch",
     "destination": "Walt Disney World, Orlando, Florida",
@@ -69,7 +69,7 @@
   },
   "agent": {
     "mode": "openai-agent-text",
-    "summary": "```json\n{\n  \"summary\": \"The best realistic Disney World trip estimate for the Bell Family of six driving from Texarkana/Genoa is the 'Drive + off-site hotel + 1 Disney park day' option, estimated at $2,850, which fits within the $2,000 to $3,000 target budget. This plan limits park days to control costs while maintaining a family-friendly experience. Other options, such as staying at a Good Neighbor hotel with 2 park days or a Disney value resort promotion, exceed the budget unless major discounts occur. Several official sources were checked, but no current strong promotions have been found yet.\",\n  \"bestMove\": {\n    \"dealId\": \"drive-offsite-one-park-day\",\n    \"title\": \"Drive + off-site hotel + 1 Disney park day\",\n    \"estimatedTotal\": 2850,\n    \"summary\": \"Most realistic path to Disney inside the $2,000–$3,000 target. It keeps the magic but limits park tickets.\",\n    \"action\": \"Watch for hotel rooms under $150/night and ticket promotions. Book only when the real total stays under $3,000.\",\n    \"sourceUrl\": \"https://disneyworld.disney.go.com/special-offers/\"\n  },\n  \"watchItems\": [\n    {\n      \"dealId\": \"drive-good-neighbor-two-days\",\n      \"title\": \"Drive + Good Neighbor hotel + 2 park days\",\n      \"estimatedTotal\": 3750,\n      \"summary\": \"Better Disney feel, but likely above budget unless a hotel or ticket discount appears.\",\n      \"action\": \"Use as stretch target. Alert only if total drops near $3,000.\",\n      \"sourceUrl\": \"https://disneyworld.disney.go.com/special-offers/\"\n    },\n    {\n      \"dealId\": \"drive-disney-value-promo\",\n      \"title\": \"Drive + Disney value resort promotion\",\n      \"estimatedTotal\": 4300,\n      \"summary\": \"Best experience, weakest budget fit. Only interesting if Disney posts a major public offer.\",\n      \"action\": \"Watch official Disney special offers. Do not book unless the full math changes.\",\n      \"sourceUrl\": \"https://disneyworld.disney.go.com/special-offers/\"\n    },\n    {\n      \"sourceId\": \"wdw-special-offers\",\n      \"sourceName\": \"Walt Disney World Special Offers\",\n      \"summary\": \"Monitor this source regularly for relevant promotions that fit your dates and family size.\",\n      \"sourceUrl\": \"https://disneyworld.disney.go.com/special-offers/\"\n    },\n    {\n      \"sourceId\": \"wdw-tickets\",\n      \"sourceName\": \"Walt Disney World Tickets\",\n      \"summary\": \"Review ticket prices here to identify any sudden discounts for selected travel dates.\",\n      \"sourceUrl\": \"https://disneyworld.disney.go.com/admission/tickets/\"\n    }\n  ],\n  \"recommendations\": [\n    \"Prioritize booking the off-site hotel plus 1 park day deal if total price confirmed under $3,000.\",\n    \"Keep monitoring Disney official special offers for potential strong promotions.\",\n    \"Consider stretch options (Good Neighbor hotel with 2 park days) only if total costs approach $3,000 after discounts.\",\n    \"Look for hotel rooms under $150 per night with free breakfast and shuttle options to add value.\",\n    \"Plan travel during lower crowd target months: January, February, May, September, November, or early December.\",\n    \"Confirm all prices include gas estimates for driving and all family members before booking.\"\n  ],\n  \"textAlertDraft\": \"Disney Alert: The 'Drive + off-site hotel + 1 Disney park day' option is currently estimated at $2,850. This fits your budget target. Please verify hotel and ticket prices today before prices change to secure this deal.\"\n}\n```",
+    "summary": "```json\n{\n  \"summary\": \"The Bell Family Disney World Watch report evaluates travel options for a family of six driving from the Texarkana/Genoa area to Walt Disney World. The focus is on keeping the total estimate between $2,000 and $3,000 with off-site or value lodging and limited park days due to budget constraints. Three main trip estimates were analyzed: (1) driving with off-site hotel and 1 park day ($2,850), (2) driving with Good Neighbor hotel and 2 park days ($3,750), and (3) driving with Disney value resort promotion ($4,300). The first option fits the budget best and is labeled a strong deal. Official Disney offer sources and ticket sources were checked but did not reveal new bookable deals. The recommendation is to watch prices carefully, especially for hotel rooms under $150/night and ticket promotions, and only book when the total stays under $3,000.\",\n  \"bestMove\": {\n    \"dealId\": \"drive-offsite-one-park-day\",\n    \"title\": \"Drive + off-site hotel + 1 Disney park day\",\n    \"estimatedTotal\": 2850,\n    \"summary\": \"Most realistic path to Disney inside the $2,000–$3,000 target. Keeps the magic with limited park tickets.\",\n    \"action\": \"Watch for hotel rooms under $150/night and ticket promos. Book only if total stays under $3,000.\",\n    \"sourceUrl\": \"https://disneyworld.disney.go.com/special-offers/\"\n  },\n  \"watchItems\": [\n    {\n      \"dealId\": \"drive-good-neighbor-two-days\",\n      \"title\": \"Drive + Good Neighbor hotel + 2 park days\",\n      \"estimatedTotal\": 3750,\n      \"summary\": \"Better Disney feel but likely above budget unless discounts appear.\",\n      \"action\": \"Use as stretch target. Alert only if total drops near $3,000.\",\n      \"sourceUrl\": \"https://disneyworld.disney.go.com/special-offers/\"\n    },\n    {\n      \"dealId\": \"drive-disney-value-promo\",\n      \"title\": \"Drive + Disney value resort promotion\",\n      \"estimatedTotal\": 4300,\n      \"summary\": \"Best experience but weakest budget fit. Watch for major Disney public offers before booking.\",\n      \"action\": \"Watch official Disney special offers. Do not book unless full math changes.\",\n      \"sourceUrl\": \"https://disneyworld.disney.go.com/special-offers/\"\n    },\n    {\n      \"dealId\": \"wdw-special-offers\",\n      \"title\": \"Walt Disney World Special Offers\",\n      \"summary\": \"Official Disney site checked with no current usable offers.\",\n      \"action\": \"Open and verify whether price signals apply to your dates and family size.\",\n      \"sourceUrl\": \"https://disneyworld.disney.go.com/special-offers/\"\n    },\n    {\n      \"dealId\": \"wdw-tickets\",\n      \"title\": \"Walt Disney World Tickets\",\n      \"summary\": \"Official tickets site checked; no new deals found.\",\n      \"action\": \"Check for updated ticket promotions relevant to your travel plans.\",\n      \"sourceUrl\": \"https://disneyworld.disney.go.com/admission/tickets/\"\n    }\n  ],\n  \"recommendations\": [\n    \"Prioritize booking the drive + off-site hotel + 1 park day option when a hotel deal under $150/night or ticket promotion appears to keep total under $3,000.\",\n    \"Use the Good Neighbor hotel + 2 park days option only as a stretch budget target and stay alert for discounts to drop price under $3,000.\",\n    \"Continue monitoring official Disney special offers and ticket sources daily for relevant promotions.\",\n    \"Avoid booking Disney value resort packages unless a major public discount significantly reduces total cost.\",\n    \"Keep the itinerary driving-friendly with limited park days and off-site or value lodging to maintain budget and family comfort.\",\n    \"Consider nice-to-have perks like free breakfast, shuttle service, and one character meal only if budget permits.\",\n    \"Verify all total price estimates carefully before booking as prices can fluctuate.\"\n  ],\n  \"textAlertDraft\": \"Disney Alert: Drive + off-site hotel + 1 Disney park day estimated at $2,850. Verify hotel and ticket prices today before booking to stay under $3,000.\"\n}\n```",
     "bestMove": "Review the generated recommendations and verify prices before booking.",
     "watchItems": [],
     "recommendations": [],
@@ -94,7 +94,7 @@
       "summary": "Checked Walt Disney World Special Offers. Review snippets and prices before treating anything as bookable.",
       "pricesFound": [],
       "snippets": [],
-      "checkedAt": "2026-12-11T05:52:49.988Z"
+      "checkedAt": "2026-12-12T05:52:40.364Z"
     },
     {
       "sourceId": "wdw-tickets",
@@ -108,7 +108,7 @@
       "snippets": [
         "y World and will be redirected to Hong Kong website to purchase Hong Kong Disneyland Park Tickets from Hong Kong International Theme Parks Limited. FPO: By clicking Continue You are going to another Disney site and a different privacy policy, terms of use and/or sales terms and conditions may apply. Do you wa"
       ],
-      "checkedAt": "2026-12-11T05:52:50.272Z"
+      "checkedAt": "2026-12-12T05:52:40.911Z"
     },
     {
       "sourceId": "undercover-tourist",
@@ -134,7 +134,7 @@
         "mpException(e)} })(this.gbar_); // Google Inc. ExploreFlightsHotelsVacation rentalsFlight DealsTracked flight pricesTracked hotel pricesChange languageChange currencyChange locationFeedbackHelpwindow.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('eixcv');Time for an upgradeLooks like yo",
         "\"}; Skip to main contentAccessibility feedbackChange appearanceSign inExploreFlightsHotelsVacation rentalsthis.gbar_=this.gbar_||{};(function(_){var window=this; try{ _.Be=function(a,b,c){if(!a.o)if(c instanceof Array){c=_.G(c);var d=c.next();try{for(;!d.done;d=c.next())_.Be(a,b,d.value)}finally{_.H(c,d)}}els"
       ],
-      "checkedAt": "2026-12-11T05:52:50.245Z"
+      "checkedAt": "2026-12-12T05:52:40.725Z"
     },
     {
       "sourceId": "southwest",
@@ -146,7 +146,7 @@
       "summary": "Checked Southwest Low Fare Calendar. Review snippets and prices before treating anything as bookable.",
       "pricesFound": [],
       "snippets": [],
-      "checkedAt": "2026-12-11T05:52:49.956Z"
+      "checkedAt": "2026-12-12T05:52:40.419Z"
     }
   ],
   "deals": [
@@ -229,7 +229,7 @@
       "sourceUrl": "https://disneyworld.disney.go.com/special-offers/"
     },
     {
-      "id": "wdw-special-offers-2026-12-11",
+      "id": "wdw-special-offers-2026-12-12",
       "sourceId": "wdw-special-offers",
       "sourceName": "Walt Disney World Special Offers",
       "sourceUrl": "https://disneyworld.disney.go.com/special-offers/",
@@ -245,12 +245,12 @@
       "action": "Open this source and verify whether the price signal applies to your dates and family size.",
       "pricesFound": [],
       "snippets": [],
-      "checkedAt": "2026-12-11T05:52:49.988Z",
+      "checkedAt": "2026-12-12T05:52:40.364Z",
       "score": 57,
       "label": "Maybe"
     },
     {
-      "id": "wdw-tickets-2026-12-11",
+      "id": "wdw-tickets-2026-12-12",
       "sourceId": "wdw-tickets",
       "sourceName": "Walt Disney World Tickets",
       "sourceUrl": "https://disneyworld.disney.go.com/admission/tickets/",
@@ -268,12 +268,12 @@
       "snippets": [
         "y World and will be redirected to Hong Kong website to purchase Hong Kong Disneyland Park Tickets from Hong Kong International Theme Parks Limited. FPO: By clicking Continue You are going to another Disney site and a different privacy policy, terms of use and/or sales terms and conditions may apply. Do you wa"
       ],
-      "checkedAt": "2026-12-11T05:52:50.272Z",
+      "checkedAt": "2026-12-12T05:52:40.911Z",
       "score": 57,
       "label": "Maybe"
     },
     {
-      "id": "google-flights-dfw-mco-2026-12-11",
+      "id": "google-flights-dfw-mco-2026-12-12",
       "sourceId": "google-flights-dfw-mco",
       "sourceName": "Google Flights DFW to Orlando",
       "sourceUrl": "https://www.google.com/travel/flights",
@@ -293,12 +293,12 @@
         "mpException(e)} })(this.gbar_); // Google Inc. ExploreFlightsHotelsVacation rentalsFlight DealsTracked flight pricesTracked hotel pricesChange languageChange currencyChange locationFeedbackHelpwindow.wiz_progress&&window.wiz_progress();window.wiz_tick&&window.wiz_tick('eixcv');Time for an upgradeLooks like yo",
         "\"}; Skip to main contentAccessibility feedbackChange appearanceSign inExploreFlightsHotelsVacation rentalsthis.gbar_=this.gbar_||{};(function(_){var window=this; try{ _.Be=function(a,b,c){if(!a.o)if(c instanceof Array){c=_.G(c);var d=c.next();try{for(;!d.done;d=c.next())_.Be(a,b,d.value)}finally{_.H(c,d)}}els"
       ],
-      "checkedAt": "2026-12-11T05:52:50.245Z",
+      "checkedAt": "2026-12-12T05:52:40.725Z",
       "score": 56,
       "label": "Maybe"
     },
     {
-      "id": "southwest-2026-12-11",
+      "id": "southwest-2026-12-12",
       "sourceId": "southwest",
       "sourceName": "Southwest Low Fare Calendar",
       "sourceUrl": "https://www.southwest.com/air/low-fare-calendar/",
@@ -314,12 +314,12 @@
       "action": "Open this source and verify whether the price signal applies to your dates and family size.",
       "pricesFound": [],
       "snippets": [],
-      "checkedAt": "2026-12-11T05:52:49.956Z",
+      "checkedAt": "2026-12-12T05:52:40.419Z",
       "score": 56,
       "label": "Maybe"
     },
     {
-      "id": "undercover-tourist-2026-12-11",
+      "id": "undercover-tourist-2026-12-12",
       "sourceId": "undercover-tourist",
       "sourceName": "Undercover Tourist Disney World Tickets",
       "sourceUrl": "https://www.undercovertourist.com/orlando/walt-disney-world-resort/",
@@ -335,7 +335,7 @@
       "action": "Open manually; this source could not be checked automatically.",
       "pricesFound": [],
       "snippets": [],
-      "checkedAt": "2026-12-11T05:52:50.273Z",
+      "checkedAt": "2026-12-12T05:52:40.911Z",
       "score": 52,
       "label": "Pass for now"
     }
